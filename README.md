@@ -7,11 +7,11 @@ Aqui você encontrará três projetos práticos desenvolvidos para demonstrar mi
 📂 Projetos incluídos
 1. Mini-análise de dataset do Kaggle
 
-Tecnologias: Python, pandas, matplotlib, seaborn
+- Tecnologias: Python, pandas, matplotlib, seaborn
 
-Descrição: Análise de um dataset financeiro simulado, com foco em identificar padrões de crédito.
+- Descrição: Análise de um dataset financeiro simulado, com foco em identificar padrões de crédito.
 
-Tarefas realizadas:
+- Tarefas realizadas:
 
 Limpeza e tratamento dos dados
 
@@ -19,13 +19,14 @@ Exploração estatística
 
 Visualização de insights com gráficos
 
+
 2. Consultas SQL em datasets públicos
 
-Tecnologias: SQL
+- Tecnologias: SQL
 
-Descrição: Construção de queries para extrair informações relevantes de um conjunto de dados de transações.
+- Descrição: Construção de queries para extrair informações relevantes de um conjunto de dados de transações.
 
-Tarefas realizadas:
+- Tarefas realizadas:
 
 Criação de consultas para identificar padrões de clientes
 
@@ -33,19 +34,21 @@ Extração de tendências de vendas
 
 Organização dos dados para análises futuras
 
+
 3. Mini-modelo de Machine Learning
 
-Tecnologias: Python, scikit-learn
+- Tecnologias: Python, scikit-learn
 
-Descrição: Modelo de classificação binária para prever aprovação de crédito.
+- Descrição: Modelo de classificação binária para prever aprovação de crédito.
 
-Tarefas realizadas:
+- Tarefas realizadas:
 
 Pré-processamento dos dados
 
 Seleção de variáveis (features)
 
 Treinamento e avaliação com métricas de precisão
+
 
 🛠️ Como rodar os projetos
 
